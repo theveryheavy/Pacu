@@ -23,11 +23,15 @@ The Part I build scored an estimated **2236.2 ± 8.7 Elo** (95% interval) over 7
 
 ## Watch Pacu
 
-![https://lichess.org/@/Pacu_Bot/tv](https://lichess-pacu-position-live.vercel.app/api/chess)
+[![Pacu's current game on Lichess](https://lichess-pacu-position-live.vercel.app/api/chess)](https://lichess.org/@/Pacu_Bot/tv)
 
 ## Availability
 
 This is Pacu's public project page. There are no downloadable builds, GitHub Releases or source code published yet.
+
+## Credits
+
+The banner uses [BoldPixels](https://github.com/YukiPixels/Boldpixels) by [Yūki (@YukiPixels)](https://linktr.ee/yukipixels), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Contributing
 

@@ -12,8 +12,6 @@
     <a href="https://github.com/theveryheavy/Pacu"><img src="https://visitor-badge.laobi.icu/badge?page_id=theveryheavy.Pacu&left_text=README%20views&right_color=blue" alt="Approximate README views"></a>
   </p>
 
-  Chess engine.
-  <br>
   <br>
   <a href="https://github.com/theveryheavy/Pacu/issues">Report a problem</a>
   ·

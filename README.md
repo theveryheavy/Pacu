@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="banner.jpg" alt="Pacu" width="1628">
+  <img src="banner.png" alt="Pacu" width="1628">
 
   <h3>Pacu</h3>
 

@@ -4,13 +4,6 @@
 
   <h3>Pacu</h3>
 
-  An independently developed UCI chess engine.
-  <br>
-  <br>
-  <a href="https://github.com/theveryheavy/Pacu/issues">Report a problem</a>
-  ·
-  <a href="https://lichess.org/@/Pacu_Bot">Play against Pacu on Lichess</a>
-
   <p>
     <a href="https://lichess.org/@/Pacu_Bot"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flichess.org%2Fapi%2Fuser%2FPacu_Bot&query=%24.perfs.blitz.rating&label=Blitz&suffix=%20Elo&color=blue" alt="Pacu Lichess blitz rating"></a>
     <a href="https://lichess.org/@/Pacu_Bot"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flichess.org%2Fapi%2Fuser%2FPacu_Bot&query=%24.perfs.rapid.rating&label=Rapid&suffix=%20Elo&color=blue" alt="Pacu Lichess rapid rating"></a>
@@ -18,6 +11,13 @@
     <a href="https://github.com/theveryheavy/Pacu/releases"><img src="https://img.shields.io/badge/Release-not%20published-lightgrey" alt="No release published"></a>
     <a href="https://github.com/theveryheavy/Pacu"><img src="https://visitor-badge.laobi.icu/badge?page_id=theveryheavy.Pacu&left_text=README%20views&right_color=blue" alt="Approximate README views"></a>
   </p>
+
+  Chess engine.
+  <br>
+  <br>
+  <a href="https://github.com/theveryheavy/Pacu/issues">Report a problem</a>
+  ·
+  <a href="https://lichess.org/@/Pacu_Bot">Play against Pacu on Lichess</a>
 
 </div>
 

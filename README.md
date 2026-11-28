@@ -34,8 +34,6 @@ The Part I build scored an estimated **2236.2 ± 8.7 Elo** (95% interval) over 7
 
 This is Pacu's public project page. There are no downloadable builds, GitHub Releases or source code published yet.
 
-The Lichess ratings update from Pacu's public profile. The README view counter is third-party and may not match GitHub's own traffic numbers.
-
 ## Credits
 
 The banner uses [BoldPixels](https://github.com/YukiPixels/Boldpixels) by [Yūki (@YukiPixels)](https://linktr.ee/yukipixels), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
